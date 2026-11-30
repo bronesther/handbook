@@ -31,7 +31,7 @@ But in case of HealthRI Reference Node the anonymisation of the imaging data wil
    | Please go to the [main page](https://eucaim-node.i3m.upv.es/), login button, register through LS-AAI and select the “Data Ingester” role. | [Registration of users in HealthRI](https://www.health-ri.nl/en/services/xnat) |
 
 **Step 6.** Provide Data Ingester Account Details:
-Open a ticket in [https://help.cancerimage.eu](https://help.cancerimage.eu), select the corresponding group (“UPV Reference nodes” or “Health-RI Reference node”) and add a request with the title: "Create a new project" and providing a name for the project, the username in EUCAIM who will manage it and an URL of provider organisation if there is any. An answer will be given soon.
+Open a ticket in [https://help.cancerimage.eu](https://help.cancerimage.eu), select the corresponding group (“UPV Reference nodes” or “Health-RI Reference node / XNAT”) and add a request with the title: "Create a new project" and providing a name for the project, the username in EUCAIM who will manage it and an URL of provider organisation if there is any. An answer will be given soon.
 
 **Step 7.** Download and install the Data Ingestion tool depending on the destination reference node:
 | UPV   | HealthRI         |
